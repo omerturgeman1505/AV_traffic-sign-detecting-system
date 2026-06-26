@@ -3,6 +3,10 @@ opencv-python
 easyocr
 torch
 torchvision
-transformers
-huggingface_hub
 pillow
+numpy
+# transformers 5.x + huggingface_hub 1.x add strict config validation that breaks the
+# pretrained GTSRB classifier (bazyl/gtsrb-model has a null label). Pin to a compatible set.
+transformers==4.44.2
+huggingface_hub==0.24.6
+tokenizers==0.19.1

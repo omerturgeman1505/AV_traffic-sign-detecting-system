@@ -60,7 +60,7 @@ source venv/bin/activate
 
 ### windows
 ```bash
-pip install ultralytics opencv-python torch torchvision easyocr transformers pillow
+pip install -r requirements.txt
 ```
 ```bash
 pip uninstall opencv-python-headless
@@ -69,12 +69,16 @@ pip install opencv-python
 ```
 #### macOS / Linux
 ```bash
-python3 -m pip install ultralytics opencv-python torch torchvision easyocr transformers pillow
+python3 -m pip install -r requirements.txt
 ```
 ```bash
 python3 -m pip uninstall opencv-python-headless opencv-python -y
 python3 -m pip install opencv-python
 ```
+
+> ℹ️ `requirements.txt` pins `transformers==4.44.2` / `huggingface_hub==0.24.6`.
+> Newer major versions (transformers 5.x) add strict config validation that breaks the
+> pretrained GTSRB classifier, so keep these pins.
 ---
 
 # Required Model
