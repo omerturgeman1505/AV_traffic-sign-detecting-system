@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+install_log.txt
+
+# Outputs
+outputs/
+
+# Ignore YOLO downloaded weights
+yolov8n.pt
+yolo11n.pt
